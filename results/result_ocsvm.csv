@@ -1,0 +1,2 @@
+model,precision,recall,f1
+OneClassSVM,0.5491329479768786,0.7251908396946565,0.625
